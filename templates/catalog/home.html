@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Главная страница{% endblock %}
+
+{% block content %}
+<div class="jumbotron bg-light p-5 rounded">
+    <h1 class="display-4">Добро пожаловать в мой блог!</h1>
+    <p class="lead">Здесь вы найдете интересные статьи и полезную информацию.</p>
+    <hr class="my-4">
+    <p>Перейдите в раздел "Блог", чтобы посмотреть все записи.</p>
+    <a class="btn btn-primary btn-lg" href="{% url 'blog:list' %}" role="button">Перейти в блог</a>
+</div>
+{% endblock %}
